@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://autogptai.github.io/gridline-studio-site/sitemap.xml
